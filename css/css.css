@@ -1,0 +1,156 @@
+/* .first{
+    border: 1px;
+    color: red;
+     border-style: dashed;
+}
+.second{
+    color: red;
+    border: 2px;
+    border-width: 10px;
+    border-style: solid;
+    text-decoration: overline underline none;   
+}
+
+a{
+    text-decoration: none;
+}
+.para{
+    text-decoration: overline underline;
+    border-radius: 5px;
+}
+.circle{
+
+    width: 100px;
+    height: 100px;
+    border: 2px;
+    border-style: solid;
+    border-radius: 50px;
+}
+.rectangle{
+
+     width: 100px;
+    height: 100px;
+    border: 2px;
+    border-style: solid;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+} */
+
+/* .one{
+text-align: center;
+    width: 500px;
+    height: 500px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+hr{
+
+    width: 300px;
+}
+.two{
+    text-align: center;
+    width: 500px;
+    height: 500px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+p{
+    border: dotted;
+    color: red;
+}
+
+table{
+    background: rgb(222, 92, 92);
+} */
+
+
+/* Day 2 */
+
+/* *{
+    margin: 0;
+    padding: 0;
+    background: rgb(231, 226, 219);
+} */
+/* .one{
+    box-sizing: border-box;
+    border-radius: 20px;
+height: 300px;
+width: 300px;
+    border: 2px solid rgb(14, 14, 14);
+    text-align: center;
+    /* margin: 0px 0px 0px 500px; */
+    /* display: inline-block; */
+    /* display: inline; */
+/* } */ */
+/* .A{
+    text-decoration: aqua   ;
+    margin: 20px;
+    border: dotted rgb(173, 102, 102);
+
+    /* border+padding */
+    /* box-sizing: border-boxs;  */
+    
+    /* padding: 0px; */
+
+/* } */ */
+/* .B{
+    margin: 20px;
+} */
+/* .two{
+
+    box-sizing: border-box;
+    display: inline-block;
+    border-radius: 20px;
+    height: 300px;
+     width: 300px;
+    border: 2px solid rgb(14, 14, 14);
+    text-align: center;
+    /* margin: 0px 0px 0px 500px; */
+/* } */ */
+/* .three{
+
+    box-sizing: border-box;
+    display: inline-block;
+    border-radius: 20px;
+    height: 300px;
+     width: 300px;
+    border: 2px solid rgb(14, 14, 14);
+    text-align: center;
+} */
+/* .four{
+
+    box-sizing: border-box;
+    display: inline-block;
+    border-radius: 20px;
+    height: 300px;
+     width: 300px;
+    border: 2px solid rgb(14, 14, 14);
+    text-align: center;
+} */
+/* .five{
+
+    box-sizing: border-box;
+    display: inline-block;
+    border-radius: 20px;
+    height: 300px;
+     width: 300px;
+    border: 2px solid rgb(14, 14, 14);
+    text-align: center;
+} */
+
+/* Day 3 */
+.flex-container{
+
+    border: 2px solid black;
+    /* display: flex; */
+    /* flex: row; */
+    /* flex-direction: column-reverse; */
+
+}
+.flex-items{
+ border: 1px dashed red;
+ width: 100px;
+ height: 10px;
+
+}
